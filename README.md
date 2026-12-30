@@ -1,72 +1,173 @@
-<!-- Header -->
-<img width="100%" alt="Minato The Flash, the Yellow Flash of Development" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B3A,100:142B57&height=170&section=header&text=Minato%20The%20Flash&fontSize=44&fontColor=FFC53D&fontAlignY=34&desc=The%20Yellow%20Flash%20of%20Development&descSize=18&descAlignY=58" />
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/main/assets/header.svg" width="100%" alt="Minato The Flash — The Yellow Flash of Development" />
+</p>
 
-<img alt="Bengali-first AI products, web apps, Telegram bots and automation tools" src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3000&pause=900&color=C98400&center=true&vCenter=true&width=360&height=40&lines=Bengali-first+AI+products;Web+apps+from+Bangladesh;Telegram+bots;Automation+tools" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1100&color=FFC53D&center=true&vCenter=true&repeat=true&width=650&height=45&lines=Building+AI+products+for+real+people;Turning+Bengali+ideas+into+working+software;Web+apps+%7C+Bots+%7C+Automation;Learning%2C+building%2C+shipping." alt="Animated developer introduction" />
+</p>
 
-**Minato — The Yellow Flash of Development ⚡**
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=minatotheflash1&label=PROFILE+VIEWS&color=FFC53D&style=flat-square&labelColor=0B1B3A" alt="Profile views" />
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/minatotheflash1?label=FOLLOWERS&style=flat-square&color=FFC53D&labelColor=0B1B3A" alt="GitHub followers" />
+  &nbsp;
+  <img src="https://img.shields.io/github/repos/minatotheflash1?label=PUBLIC+REPOS&style=flat-square&color=FFC53D&labelColor=0B1B3A" alt="Public repositories" />
+  &nbsp;
+  <img src="https://img.shields.io/github/stars/minatotheflash1?affiliations=OWNER&label=STARS&style=flat-square&color=FFC53D&labelColor=0B1B3A" alt="Repository stars" />
+</p>
 
-বাংলায় ভাবি, কাজের জিনিস বানাই।
+<p align="center">
+  <strong>বাংলায় ভাবি, কাজের জিনিস বানাই।</strong>
+</p>
 
-</div>
+---
 
-## About
+## About Me
 
-I'm a builder from Bangladesh. I make Bengali-first AI products, web apps, Telegram bots and automation tools, and I put them online where people can use them.
+I'm **Minato The Flash**, an independent developer from Bangladesh.
 
+I build Bengali-first AI products, practical web applications, Telegram bots and automation tools. My focus is turning ideas into usable software — from the first interface to the underlying systems.
 
-Currently learning advanced web architecture and automation.
+- **Building:** AI-powered products and tools with practical everyday use.
+- **Creating:** Web applications, desktop software, bots and creative tools.
+- **Exploring:** AI integrations, backend architecture and automation.
+- **Learning:** Advanced web architecture, scalable systems and better engineering practices.
 
-## Featured projects
+My approach is simple: understand the problem, build something useful, and keep improving it.
 
-| Project | What it is |
-| :-- | :-- |
-| **[Edith](https://edith-website-alpha.vercel.app)** | Windows voice assistant. *Say it once. Watch it get done.* |
-| **[MinatoRoute](https://minatoroute.vercel.app)** | AI API router with free and premium tiers |
-| **[Cholochobi Studio](https://cholochobi-studio.vercel.app)** | Bengali 2D animation studio that runs in the browser |
-| **[ভাইভা বোর্ড](https://viva-board.vercel.app)** | AI viva practice for BCS, bank, primary and university |
-| **[Hello Ochena](https://hello-ochena.vercel.app)** | Anonymous stranger chat for Bangladesh |
-| **[M TOUR (Minato Play)](https://minato-play.vercel.app)** | Free Fire custom-room tournament platform |
-| **[Digital Desh News](https://digital-desh-news.vercel.app)** | Bengali AI and technology news |
-| **[Minato Downloader](https://minato-downloader-v2.vercel.app)** | Free video downloader |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/main/assets/divider.svg" width="100%" alt="" />
+</p>
 
-## Tech stack
+## Featured Projects
 
+A selection of products and platforms I've built.
 
-<div align="center">
+| Project | What it does | Status |
+|:--|:--|:--:|
+| **[Edith](https://edith-website-alpha.vercel.app)** | Windows voice assistant — Say it once. Watch it get done. | <img src="https://img.shields.io/badge/LIVE-FFC53D?style=flat-square&labelColor=0B1B3A" alt="Live" /> |
+| **[MinatoRoute](https://minatoroute.vercel.app)** | AI API router with free and premium tiers. | <img src="https://img.shields.io/badge/LIVE-FFC53D?style=flat-square&labelColor=0B1B3A" alt="Live" /> |
+| **[Cholochobi Studio](https://cholochobi-studio.vercel.app)** | Bengali browser-based 2D animation studio. | <img src="https://img.shields.io/badge/LIVE-FFC53D?style=flat-square&labelColor=0B1B3A" alt="Live" /> |
+| **[ভাইভা বোর্ড](https://viva-board.vercel.app)** | AI viva practice for BCS, bank, primary and university exams. | <img src="https://img.shields.io/badge/LIVE-FFC53D?style=flat-square&labelColor=0B1B3A" alt="Live" /> |
+| **[Hello Ochena](https://hello-ochena.vercel.app)** | Anonymous stranger chat platform for Bangladesh. | <img src="https://img.shields.io/badge/LIVE-FFC53D?style=flat-square&labelColor=0B1B3A" alt="Live" /> |
+| **[M TOUR — Minato Play](https://minato-play.vercel.app)** | Free Fire custom-room tournament platform. | <img src="https://img.shields.io/badge/LIVE-FFC53D?style=flat-square&labelColor=0B1B3A" alt="Live" /> |
+| **[Digital Desh News](https://digital-desh-news.vercel.app)** | Bengali AI and technology news platform. | <img src="https://img.shields.io/badge/LIVE-FFC53D?style=flat-square&labelColor=0B1B3A" alt="Live" /> |
+| **[Minato Downloader](https://minato-downloader-v2.vercel.app)** | Free video downloader. | <img src="https://img.shields.io/badge/LIVE-FFC53D?style=flat-square&labelColor=0B1B3A" alt="Live" /> |
 
-<img alt="Python, JavaScript, TypeScript, React, HTML, CSS, Node.js, Supabase, Postgres, Vercel, Git, GitHub, VS Code, Figma" src="https://skillicons.dev/icons?i=py,js,ts,react,html,css,nodejs,supabase,postgres,vercel,git,github,vscode,figma&perline=7" />
+<p align="center">
+  <sub>Each project has its own purpose, architecture and evolving feature set.</sub>
+</p>
 
-<br /><br />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/main/assets/divider.svg" width="100%" alt="" />
+</p>
 
-<img alt="Telegram Bot API" src="https://img.shields.io/badge/Telegram_Bot_API-0B1B3A?style=flat-square&logo=telegram&logoColor=FFC53D" />
-<img alt="REST and AI APIs" src="https://img.shields.io/badge/REST_%2F_AI_APIs-0B1B3A?style=flat-square" />
-<img alt="Neon Postgres" src="https://img.shields.io/badge/Neon_Postgres-0B1B3A?style=flat-square" />
-<img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-0B1B3A?style=flat-square&logo=ffmpeg&logoColor=FFC53D" />
+## Tech Stack
 
-</div>
+Tools and technologies I use across my projects.
 
-## GitHub activity
+**Languages & Frontend**
 
+<p>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react&theme=dark" alt="Python, JavaScript, TypeScript, HTML, CSS and React" />
+</p>
 
-<div align="center">
+**Backend & Infrastructure**
 
-<img width="420" alt="GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=minatotheflash1&show_icons=true&hide_rank=true&hide_border=true&bg_color=0B1B3A&title_color=FFC53D&icon_color=FFC53D&text_color=F8F4E9" />
-<img width="420" alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=minatotheflash1&layout=compact&hide_border=true&bg_color=0B1B3A&title_color=FFC53D&text_color=F8F4E9" />
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,supabase,vercel,postgres&theme=dark" alt="Node.js, Supabase, Vercel and PostgreSQL" />
+</p>
 
-<img width="420" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=minatotheflash1&hide_border=true&background=0B1B3A&ring=FFC53D&fire=FFC53D&currStreakLabel=FFC53D&currStreakNum=F8F4E9&sideNums=F8F4E9&sideLabels=F8F4E9&dates=AAB4C8" />
+**Development & Design**
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code and Figma" />
+</p>
+
+**APIs & Media**
+
+<p>
+  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot API" />
+  <img src="https://img.shields.io/badge/REST_%26_AI_APIs-FFC53D?style=flat-square&labelColor=0B1B3A" alt="REST and AI APIs" />
+  <img src="https://img.shields.io/badge/Neon_Postgres-00E599?style=flat-square&logo=neon&logoColor=0B1B3A" alt="Neon Postgres" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+## GitHub Activity
+
+A look at my public GitHub development statistics.
+
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=minatotheflash1&show_icons=true&hide_border=true&bg_color=050D24&title_color=FFC53D&text_color=C7D2E5&icon_color=FFC53D&ring_color=FFC53D" alt="GitHub statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=minatotheflash1&layout=compact&hide_border=true&bg_color=050D24&title_color=FFC53D&text_color=C7D2E5&langs_count=8" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com/?user=minatotheflash1&hide_border=true&background=050D24&border=142B57&stroke=142B57&ring=FFC53D&fire=FFC53D&currStreakNum=F3F6FC&sideNums=FFC53D&currStreakLabel=FFC53D&sideLabels=C7D2E5&dates=8299BB" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <sub>Statistics reflect the data available to the respective GitHub services.</sub>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+## Contribution Snake
+
+A small animated representation of my GitHub contribution grid.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+## GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=minatotheflash1&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=12&margin-h=12" width="100%" alt="GitHub achievement trophies" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/main/assets/divider.svg" width="100%" alt="" />
+</p>
 
 ## Connect
 
-<div align="center">
+I'm open to conversations about development, AI products, creative technology and automation.
 
-<a href="https://t.me/minato_namikaze_777"><img alt="Message me on Telegram" src="https://img.shields.io/badge/Telegram-Message_me-FFC53D?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B1B3A" /></a>
-<img alt="Discord username: minatosir" src="https://img.shields.io/badge/Discord-minatosir-FFC53D?style=for-the-badge&logo=discord&logoColor=white&labelColor=0B1B3A" />
-<br />
+<p align="center">
+  <a href="https://t.me/minato_namikaze_777">
+    <img src="https://img.shields.io/badge/Telegram-Connect-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Connect on Telegram" />
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Discord-minatosir-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord username: minatosir" />
+</p>
 
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=minatotheflash1&label=Profile+views&color=0B1B3A&style=flat-square" />
+<p align="center">
+  <sub>Bangladesh · Independent Developer · Building with curiosity.</sub>
+</p>
 
-</div>
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B3A,100:142B57&height=60&section=footer" />
+---
+
+<p align="center">
+  <strong>⚡ Minato — The Yellow Flash of Development</strong>
+  <br />
+  <sub>বাংলায় ভাবি, কাজের জিনিস বানাই।</sub>
+  <br /><br />
+  <img src="https://img.shields.io/badge/BUILD-FFC53D?style=flat-square&labelColor=0B1B3A" alt="Build" />
+  <img src="https://img.shields.io/badge/LEARN-FFC53D?style=flat-square&labelColor=0B1B3A" alt="Learn" />
+  <img src="https://img.shields.io/badge/SHIP-FFC53D?style=flat-square&labelColor=0B1B3A" alt="Ship" />
+</p>
