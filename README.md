@@ -1,92 +1,78 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=F6E27F&height=250&section=header&text=Minato%20Namikaze&fontSize=70&animation=twinkling&fontAlignY=35&desc=The%20Yellow%20Flash%20of%20Development%20%E2%9A%A1&descAlignY=55&descAlign=62" alt="Header Banner" />
-</div>
+<!-- Header -->
+<img width="100%" alt="Minato The Flash, the Yellow Flash of Development" src="https://capsule-render.vercel.app/api?type=waving&color=0B1B3A&height=210&section=header&text=Minato%20The%20Flash&fontSize=44&fontColor=FFC53D&fontAlignY=35&desc=The%20Yellow%20Flash%20of%20Development&descSize=18&descAlignY=56" />
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F6E27F&center=true&vCenter=true&width=550&lines=Part-Time+Developer+💻;Architect+of+JARVIS+🤖;Mastering+React+%26+Python+🐍;Coding+in+the+Shadows+⚡" alt="Typing SVG" />
-  </a>
+
+<img alt="Bengali-first AI products, web apps, Telegram bots and automation tools" src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3000&pause=900&color=C98400&center=true&vCenter=true&width=360&height=40&lines=Bengali-first+AI+products;Web+apps+from+Bangladesh;Telegram+bots;Automation+tools" />
+
+**Minato — The Yellow Flash of Development ⚡**
+
+বাংলায় ভাবি, কাজের জিনিস বানাই।
+
 </div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Minato-Namikaze&label=Profile%20Views&color=F6E27F&style=for-the-badge" alt="Profile Views" />
-</p>
+## About
 
-<br/>
+I'm a builder from Bangladesh. I make Bengali-first AI products, web apps, Telegram bots and automation tools, and I put them online where people can use them.
+
+
+Currently learning advanced web architecture and automation.
+
+## Featured projects
+
+| Project | What it is |
+| :-- | :-- |
+| **[Edith](https://edith-website-alpha.vercel.app)** | Windows voice assistant. *Say it once. Watch it get done.* |
+| **[MinatoRoute](https://minatoroute.vercel.app)** | AI API router with free and premium tiers |
+| **[Cholochobi Studio](https://cholochobi-studio.vercel.app)** | Bengali 2D animation studio that runs in the browser |
+| **[ভাইভা বোর্ড](https://viva-board.vercel.app)** | AI viva practice for BCS, bank, primary and university |
+| **[Hello Ochena](https://hello-ochena.vercel.app)** | Anonymous stranger chat for Bangladesh |
+| **[M TOUR (Minato Play)](https://minato-play.vercel.app)** | Free Fire custom-room tournament platform |
+| **[Digital Desh News](https://digital-desh-news.vercel.app)** | Bengali AI and technology news |
+| **[Minato Downloader](https://minato-downloader-v2.vercel.app)** | Free video downloader |
+
+
+## Tech stack
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Minato-Namikaze&theme=radical&row=1&column=6&margin-w=15&no-frame=true&no-bg=true" alt="GitHub Trophies" />
+
+<img alt="Python, JavaScript, TypeScript, React, HTML, CSS, Node.js, Supabase, Postgres, Vercel, Git, GitHub, VS Code, Figma" src="https://skillicons.dev/icons?i=py,js,ts,react,html,css,nodejs,supabase,postgres,vercel,git,github,vscode,figma&perline=7" />
+
+<br /><br />
+
+<img alt="Telegram Bot API" src="https://img.shields.io/badge/Telegram_Bot_API-0B1B3A?style=flat-square&logo=telegram&logoColor=FFC53D" />
+<img alt="REST and AI APIs" src="https://img.shields.io/badge/REST_%2F_AI_APIs-0B1B3A?style=flat-square" />
+<img alt="Neon Postgres" src="https://img.shields.io/badge/Neon_Postgres-0B1B3A?style=flat-square" />
+<img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-0B1B3A?style=flat-square&logo=ffmpeg&logoColor=FFC53D" />
+
 </div>
 
-<br/>
+## GitHub activity
 
-<table align="center" width="100%" style="border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td width="60%" valign="top" style="border: none;">
-      <h2>⚡ About Me</h2>
-      <ul>
-        <li>💼 <strong>Role:</strong> Part-Time Developer</li>
-        <li>🌱 <strong>Learning Path:</strong> Advanced Web Dev, Logic Building & Automation</li>
-        <li>💬 <strong>Ask me about:</strong> Python, React, C, and Front-End Architecture</li>
-        <li>⚡ <strong>Vibe:</strong> <i>"A ninja who works in the shadows, coding step by step!"</i></li>
-      </ul>
-      <br/>
-      <h2>🤖 Spotlight Project</h2>
-      <blockquote>
-        <p>Currently engineering <strong>JARVIS</strong> — pushing the boundaries of my development skills to build something truly awesome and intelligent.</p>
-      </blockquote>
-    </td>
-    <td width="40%" valign="top" style="border: none;">
-      <h2 align="center">📫 Connect With Me</h2>
-      <p align="center">
-        <a href="https://t.me/minato_namikaze_777" target="_blank">
-          <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-        </a>
-        <br/><br/>
-        <a href="https://discordapp.com/users/minatosir" target="_blank">
-          <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-        </a>
-      </p>
-      <br/>
-      <h2 align="center">😄 Random Dev Joke</h2>
-      <p align="center">
-        <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder=true" alt="Jokes Card" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<h2 align="center">🛠️ Tech Arsenal</h2>
-<p align="center">
-  <i>Languages</i><br/>
-  <img src="https://skillicons.dev/icons?i=c,py,html,css,js" alt="Languages" /><br/><br/>
-  <i>Frameworks & Tools</i><br/>
-  <img src="https://skillicons.dev/icons?i=react,git,github,vscode,figma" alt="Tools" />
-</p>
-
-<br/>
-
-<h2 align="center">📊 GitHub Analytics</h2>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Minato-Namikaze&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Minato-Namikaze&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="Top Languages" />
-</div>
-
-<br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Minato-Namikaze&theme=tokyonight&hide_border=true&background=0D1117" width="100%" alt="GitHub Streak" />
+
+<img width="420" alt="GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=minatotheflash1&show_icons=true&hide_rank=true&hide_border=true&bg_color=0B1B3A&title_color=FFC53D&icon_color=FFC53D&text_color=F8F4E9" />
+<img width="420" alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=minatotheflash1&layout=compact&hide_border=true&bg_color=0B1B3A&title_color=FFC53D&text_color=F8F4E9" />
+
+<img width="420" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=minatotheflash1&hide_border=true&background=0B1B3A&ring=FFC53D&fire=FFC53D&currStreakLabel=FFC53D&currStreakNum=F8F4E9&sideNums=F8F4E9&sideLabels=F8F4E9&dates=AAB4C8" />
+
+<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=minatotheflash1&bg_color=0B1B3A&color=F8F4E9&line=FFC53D&point=F8F4E9&area=true&area_color=FFC53D&hide_border=true" />
+
 </div>
 
-<br/>
+## Connect
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Minato-Namikaze&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="100%" alt="Activity Graph" />
+
+
+<a href="https://t.me/minato_namikaze_777"><img alt="Message me on Telegram" src="https://img.shields.io/badge/Telegram-Message_me-FFC53D?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B1B3A" /></a>
+<img alt="Discord username: minatosir" src="https://img.shields.io/badge/Discord-minatosir-FFC53D?style=for-the-badge&logo=discord&logoColor=white&labelColor=0B1B3A" />
+
+<br /><br />
+
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=minatotheflash1&label=Profile+views&color=0B1B3A&style=flat-square" />
+
 </div>
 
-<br/>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=F6E27F&height=100&section=footer" alt="Footer" />
-</p>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0B1B3A&height=100&section=footer" />
