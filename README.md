@@ -1,6 +1,5 @@
 <!-- Header -->
-<img width="100%" alt="Minato The Flash, the Yellow Flash of Development" src="https://capsule-render.vercel.app/api?type=waving&color=0B1B3A&height=210&section=header&text=Minato%20The%20Flash&fontSize=44&fontColor=FFC53D&fontAlignY=35&desc=The%20Yellow%20Flash%20of%20Development&descSize=18&descAlignY=56" />
-
+<img width="100%" alt="Minato The Flash, the Yellow Flash of Development" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B3A,100:142B57&height=170&section=header&text=Minato%20The%20Flash&fontSize=44&fontColor=FFC53D&fontAlignY=34&desc=The%20Yellow%20Flash%20of%20Development&descSize=18&descAlignY=58" />
 <div align="center">
 
 <img alt="Bengali-first AI products, web apps, Telegram bots and automation tools" src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3000&pause=900&color=C98400&center=true&vCenter=true&width=360&height=40&lines=Bengali-first+AI+products;Web+apps+from+Bangladesh;Telegram+bots;Automation+tools" />
@@ -31,8 +30,8 @@ Currently learning advanced web architecture and automation.
 | **[Digital Desh News](https://digital-desh-news.vercel.app)** | Bengali AI and technology news |
 | **[Minato Downloader](https://minato-downloader-v2.vercel.app)** | Free video downloader |
 
-
 ## Tech stack
+
 
 <div align="center">
 
@@ -57,22 +56,17 @@ Currently learning advanced web architecture and automation.
 
 <img width="420" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=minatotheflash1&hide_border=true&background=0B1B3A&ring=FFC53D&fire=FFC53D&currStreakLabel=FFC53D&currStreakNum=F8F4E9&sideNums=F8F4E9&sideLabels=F8F4E9&dates=AAB4C8" />
 
-<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=minatotheflash1&bg_color=0B1B3A&color=F8F4E9&line=FFC53D&point=F8F4E9&area=true&area_color=FFC53D&hide_border=true" />
-
 </div>
 
 ## Connect
 
 <div align="center">
 
-
 <a href="https://t.me/minato_namikaze_777"><img alt="Message me on Telegram" src="https://img.shields.io/badge/Telegram-Message_me-FFC53D?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B1B3A" /></a>
 <img alt="Discord username: minatosir" src="https://img.shields.io/badge/Discord-minatosir-FFC53D?style=for-the-badge&logo=discord&logoColor=white&labelColor=0B1B3A" />
-
-<br /><br />
+<br />
 
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=minatotheflash1&label=Profile+views&color=0B1B3A&style=flat-square" />
 
 </div>
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0B1B3A&height=100&section=footer" />
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B3A,100:142B57&height=60&section=footer" />
