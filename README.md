@@ -11,8 +11,6 @@
   &nbsp;
   <img src="https://img.shields.io/github/followers/minatotheflash1?label=FOLLOWERS&style=flat-square&color=FFC53D&labelColor=0B1B3A" alt="GitHub followers" />
   &nbsp;
-  <img src="https://img.shields.io/github/repos/minatotheflash1?label=PUBLIC+REPOS&style=flat-square&color=FFC53D&labelColor=0B1B3A" alt="Public repositories" />
-  &nbsp;
   <img src="https://img.shields.io/github/stars/minatotheflash1?affiliations=OWNER&label=STARS&style=flat-square&color=FFC53D&labelColor=0B1B3A" alt="Repository stars" />
 </p>
 
@@ -128,16 +126,6 @@ A small animated representation of my GitHub contribution grid.
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/output/github-contribution-grid-snake.svg" />
     <img src="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/minatotheflash1/minatotheflash1/main/assets/divider.svg" width="100%" alt="" />
-</p>
-
-## GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=minatotheflash1&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=12&margin-h=12" width="100%" alt="GitHub achievement trophies" />
 </p>
 
 <p align="center">
